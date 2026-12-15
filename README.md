@@ -8,6 +8,7 @@
 - **Ngôn ngữ:** C++17 / C++20
 - **Giao diện:** Qt 6 Widgets
 - **Giao thức:** TCP, 2 kênh kết nối (Control Channel và Data Channels)
+- **Build:** CMake 3.16 trở lên
 
 ## Video demo
 
