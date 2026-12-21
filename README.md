@@ -22,6 +22,7 @@
 | 2 | 079206010102 | Huỳnh Gia Đức Huy | TV2 |
 | 3 | 074206000503 | Đỗ Đình Tuyển | TV3 |
 | 4 | 001206002164 | Nguyễn Văn Hiến | TV4 |
+| 5 | 066306015440 | Cao Kỳ Duyên | TV5 |
 
 ## Kiến trúc
 
